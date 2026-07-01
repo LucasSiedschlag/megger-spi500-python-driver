@@ -1,0 +1,24 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+
+# Build artifacts
+build/
+dist/
+
+# Tool caches
+.mypy_cache/
+.ruff_cache/
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Local bench config and logs
+config/spi500_hosts.ini
+*.jsonl
+*.log
+
+# Virtual environments
+.venv/
+venv/

@@ -1,0 +1,41 @@
+[build-system]
+requires = ["setuptools>=69"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "megger-spi500-python-driver"
+version = "0.1.0"
+description = "Python driver and communication library for Megger SPI500 current injection test set automation."
+readme = "README.md"
+requires-python = ">=3.9"
+dependencies = []
+
+[project.optional-dependencies]
+dev = [
+  "mypy>=1.11,<2",
+  "ruff>=0.11,<1",
+]
+
+[tool.setuptools]
+packages = ["spi500_client", "tools"]
+
+[tool.ruff]
+line-length = 100
+target-version = "py39"
+src = ["spi500_client", "tests", "tools"]
+
+[tool.ruff.lint]
+select = ["B", "E", "F", "I"]
+
+[tool.ruff.lint.per-file-ignores]
+"tests/test_client.py" = ["E501"]
+"tools/*.py" = ["E402"]
+
+[tool.mypy]
+python_version = "3.9"
+files = ["spi500_client", "tests", "tools"]
+check_untyped_defs = true
+no_implicit_optional = true
+warn_redundant_casts = true
+warn_unused_ignores = true
+warn_unused_configs = true

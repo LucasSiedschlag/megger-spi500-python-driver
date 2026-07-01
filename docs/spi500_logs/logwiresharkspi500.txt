@@ -1,0 +1,228 @@
+No.     Time           Source                Destination           Protocol Length Info
+      1 0.000000000    169.254.215.105       255.255.255.255       UDP      48     8001 → 8001 Len=6
+
+Frame 1: Packet, 48 bytes on wire (384 bits), 48 bytes captured (384 bits) on interface \Device\NPF_{222E763F-F9C7-40C2-AFA0-896F81F0A5AE}, id 0
+Ethernet II, Src: DongguanKing_7:66:fc (34:29:8f:77:66:fc), Dst: Broadcast (ff:ff:ff:ff:ff:ff)
+Internet Protocol Version 4, Src: 169.254.215.105, Dst: 255.255.255.255
+User Datagram Protocol, Src Port: 8001, Dst Port: 8001
+Data (6 bytes)
+
+0000  4d 45 47 47 45 52                                 MEGGER
+
+No.     Time           Source                Destination           Protocol Length Info
+      2 0.000616100    169.254.183.41        255.255.255.255       UDP      69     8001 → 8001 Len=27
+
+Frame 2: Packet, 69 bytes on wire (552 bits), 69 bytes captured (552 bits) on interface \Device\NPF_{222E763F-F9C7-40C2-AFA0-896F81F0A5AE}, id 0
+Ethernet II, Src: Megger_02:b1:09 (00:26:a1:02:b1:09), Dst: Broadcast (ff:ff:ff:ff:ff:ff)
+Internet Protocol Version 4, Src: 169.254.183.41, Dst: 255.255.255.255
+User Datagram Protocol, Src Port: 8001, Dst Port: 8001
+Data (27 bytes)
+
+0000  53 50 2d 32 30 35 30 37 30 34 30 30 30 39 2d 35   SP-20507040009-5
+0010  30 30 2d 32 32 31 20 6d 69 6e 3b                  00-221 min;
+
+No.     Time           Source                Destination           Protocol Length Info
+      3 1.996671000    169.254.215.105       255.255.255.255       UDP      48     8001 → 8001 Len=6
+
+Frame 3: Packet, 48 bytes on wire (384 bits), 48 bytes captured (384 bits) on interface \Device\NPF_{222E763F-F9C7-40C2-AFA0-896F81F0A5AE}, id 0
+Ethernet II, Src: DongguanKing_7:66:fc (34:29:8f:77:66:fc), Dst: Broadcast (ff:ff:ff:ff:ff:ff)
+Internet Protocol Version 4, Src: 169.254.215.105, Dst: 255.255.255.255
+User Datagram Protocol, Src Port: 8001, Dst Port: 8001
+Data (6 bytes)
+
+0000  4d 45 47 47 45 52                                 MEGGER
+
+No.     Time           Source                Destination           Protocol Length Info
+      4 1.997220100    169.254.183.41        255.255.255.255       UDP      69     8001 → 8001 Len=27
+
+Frame 4: Packet, 69 bytes on wire (552 bits), 69 bytes captured (552 bits) on interface \Device\NPF_{222E763F-F9C7-40C2-AFA0-896F81F0A5AE}, id 0
+Ethernet II, Src: Megger_02:b1:09 (00:26:a1:02:b1:09), Dst: Broadcast (ff:ff:ff:ff:ff:ff)
+Internet Protocol Version 4, Src: 169.254.183.41, Dst: 255.255.255.255
+User Datagram Protocol, Src Port: 8001, Dst Port: 8001
+Data (27 bytes)
+
+0000  53 50 2d 32 30 35 30 37 30 34 30 30 30 39 2d 35   SP-20507040009-5
+0010  30 30 2d 32 32 31 20 6d 69 6e 3b                  00-221 min;
+
+No.     Time           Source                Destination           Protocol Length Info
+      5 3.879785900    0.0.0.0               255.255.255.255       DHCP     343    DHCP Discover - Transaction ID 0x33b0815c
+
+Frame 5: Packet, 343 bytes on wire (2744 bits), 343 bytes captured (2744 bits) on interface \Device\NPF_{222E763F-F9C7-40C2-AFA0-896F81F0A5AE}, id 0
+Ethernet II, Src: DongguanKing_7:66:fc (34:29:8f:77:66:fc), Dst: Broadcast (ff:ff:ff:ff:ff:ff)
+Internet Protocol Version 4, Src: 0.0.0.0, Dst: 255.255.255.255
+User Datagram Protocol, Src Port: 68, Dst Port: 67
+Dynamic Host Configuration Protocol (Discover)
+
+No.     Time           Source                Destination           Protocol Length Info
+      6 3.993692800    169.254.215.105       255.255.255.255       UDP      48     8001 → 8001 Len=6
+
+Frame 6: Packet, 48 bytes on wire (384 bits), 48 bytes captured (384 bits) on interface \Device\NPF_{222E763F-F9C7-40C2-AFA0-896F81F0A5AE}, id 0
+Ethernet II, Src: DongguanKing_7:66:fc (34:29:8f:77:66:fc), Dst: Broadcast (ff:ff:ff:ff:ff:ff)
+Internet Protocol Version 4, Src: 169.254.215.105, Dst: 255.255.255.255
+User Datagram Protocol, Src Port: 8001, Dst Port: 8001
+Data (6 bytes)
+
+0000  4d 45 47 47 45 52                                 MEGGER
+
+No.     Time           Source                Destination           Protocol Length Info
+      7 3.994362500    169.254.183.41        255.255.255.255       UDP      69     8001 → 8001 Len=27
+
+Frame 7: Packet, 69 bytes on wire (552 bits), 69 bytes captured (552 bits) on interface \Device\NPF_{222E763F-F9C7-40C2-AFA0-896F81F0A5AE}, id 0
+Ethernet II, Src: Megger_02:b1:09 (00:26:a1:02:b1:09), Dst: Broadcast (ff:ff:ff:ff:ff:ff)
+Internet Protocol Version 4, Src: 169.254.183.41, Dst: 255.255.255.255
+User Datagram Protocol, Src Port: 8001, Dst Port: 8001
+Data (27 bytes)
+
+0000  53 50 2d 32 30 35 30 37 30 34 30 30 30 39 2d 35   SP-20507040009-5
+0010  30 30 2d 32 32 31 20 6d 69 6e 3b                  00-221 min;
+
+No.     Time           Source                Destination           Protocol Length Info
+      8 5.992599800    169.254.215.105       255.255.255.255       UDP      48     8001 → 8001 Len=6
+
+Frame 8: Packet, 48 bytes on wire (384 bits), 48 bytes captured (384 bits) on interface \Device\NPF_{222E763F-F9C7-40C2-AFA0-896F81F0A5AE}, id 0
+Ethernet II, Src: DongguanKing_7:66:fc (34:29:8f:77:66:fc), Dst: Broadcast (ff:ff:ff:ff:ff:ff)
+Internet Protocol Version 4, Src: 169.254.215.105, Dst: 255.255.255.255
+User Datagram Protocol, Src Port: 8001, Dst Port: 8001
+Data (6 bytes)
+
+0000  4d 45 47 47 45 52                                 MEGGER
+
+No.     Time           Source                Destination           Protocol Length Info
+      9 5.993147100    169.254.183.41        255.255.255.255       UDP      69     8001 → 8001 Len=27
+
+Frame 9: Packet, 69 bytes on wire (552 bits), 69 bytes captured (552 bits) on interface \Device\NPF_{222E763F-F9C7-40C2-AFA0-896F81F0A5AE}, id 0
+Ethernet II, Src: Megger_02:b1:09 (00:26:a1:02:b1:09), Dst: Broadcast (ff:ff:ff:ff:ff:ff)
+Internet Protocol Version 4, Src: 169.254.183.41, Dst: 255.255.255.255
+User Datagram Protocol, Src Port: 8001, Dst Port: 8001
+Data (27 bytes)
+
+0000  53 50 2d 32 30 35 30 37 30 34 30 30 30 39 2d 35   SP-20507040009-5
+0010  30 30 2d 32 32 31 20 6d 69 6e 3b                  00-221 min;
+
+No.     Time           Source                Destination           Protocol Length Info
+     10 6.929694500    DongguanKing_7:66:fc  Broadcast             ARP      42     Who has 169.254.183.41? Tell 169.254.215.105
+
+Frame 10: Packet, 42 bytes on wire (336 bits), 42 bytes captured (336 bits) on interface \Device\NPF_{222E763F-F9C7-40C2-AFA0-896F81F0A5AE}, id 0
+Ethernet II, Src: DongguanKing_7:66:fc (34:29:8f:77:66:fc), Dst: Broadcast (ff:ff:ff:ff:ff:ff)
+Address Resolution Protocol (request)
+
+No.     Time           Source                Destination           Protocol Length Info
+     11 6.930318400    Megger_02:b1:09       DongguanKing_7:66:fc  ARP      60     169.254.183.41 is at 00:26:a1:02:b1:09
+
+Frame 11: Packet, 60 bytes on wire (480 bits), 60 bytes captured (480 bits) on interface \Device\NPF_{222E763F-F9C7-40C2-AFA0-896F81F0A5AE}, id 0
+Ethernet II, Src: Megger_02:b1:09 (00:26:a1:02:b1:09), Dst: DongguanKing_7:66:fc (34:29:8f:77:66:fc)
+Address Resolution Protocol (reply)
+
+No.     Time           Source                Destination           Protocol Length Info
+     12 6.930349400    169.254.215.105       169.254.183.41        TCP      66     55296 → 8000 [SYN] Seq=0 Win=65535 Len=0 MSS=1460 WS=256 SACK_PERM
+
+Frame 12: Packet, 66 bytes on wire (528 bits), 66 bytes captured (528 bits) on interface \Device\NPF_{222E763F-F9C7-40C2-AFA0-896F81F0A5AE}, id 0
+Ethernet II, Src: DongguanKing_7:66:fc (34:29:8f:77:66:fc), Dst: Megger_02:b1:09 (00:26:a1:02:b1:09)
+Internet Protocol Version 4, Src: 169.254.215.105, Dst: 169.254.183.41
+Transmission Control Protocol, Src Port: 55296, Dst Port: 8000, Seq: 0, Len: 0
+
+No.     Time           Source                Destination           Protocol Length Info
+     13 6.931133800    169.254.183.41        169.254.215.105       TCP      60     8000 → 55296 [SYN, ACK] Seq=0 Ack=1 Win=32768 Len=0 MSS=1546
+
+Frame 13: Packet, 60 bytes on wire (480 bits), 60 bytes captured (480 bits) on interface \Device\NPF_{222E763F-F9C7-40C2-AFA0-896F81F0A5AE}, id 0
+Ethernet II, Src: Megger_02:b1:09 (00:26:a1:02:b1:09), Dst: DongguanKing_7:66:fc (34:29:8f:77:66:fc)
+Internet Protocol Version 4, Src: 169.254.183.41, Dst: 169.254.215.105
+Transmission Control Protocol, Src Port: 8000, Dst Port: 55296, Seq: 0, Ack: 1, Len: 0
+
+No.     Time           Source                Destination           Protocol Length Info
+     14 6.931203500    169.254.215.105       169.254.183.41        TCP      54     55296 → 8000 [ACK] Seq=1 Ack=1 Win=65535 Len=0
+
+Frame 14: Packet, 54 bytes on wire (432 bits), 54 bytes captured (432 bits) on interface \Device\NPF_{222E763F-F9C7-40C2-AFA0-896F81F0A5AE}, id 0
+Ethernet II, Src: DongguanKing_7:66:fc (34:29:8f:77:66:fc), Dst: Megger_02:b1:09 (00:26:a1:02:b1:09)
+Internet Protocol Version 4, Src: 169.254.215.105, Dst: 169.254.183.41
+Transmission Control Protocol, Src Port: 55296, Dst Port: 8000, Seq: 1, Ack: 1, Len: 0
+
+No.     Time           Source                Destination           Protocol Length Info
+     15 6.932551400    169.254.215.105       169.254.183.41        TCP      55     55296 → 8000 [PSH, ACK] Seq=1 Ack=1 Win=65535 Len=1
+
+Frame 15: Packet, 55 bytes on wire (440 bits), 55 bytes captured (440 bits) on interface \Device\NPF_{222E763F-F9C7-40C2-AFA0-896F81F0A5AE}, id 0
+Ethernet II, Src: DongguanKing_7:66:fc (34:29:8f:77:66:fc), Dst: Megger_02:b1:09 (00:26:a1:02:b1:09)
+Internet Protocol Version 4, Src: 169.254.215.105, Dst: 169.254.183.41
+Transmission Control Protocol, Src Port: 55296, Dst Port: 8000, Seq: 1, Ack: 1, Len: 1
+Data (1 byte)
+
+0000  3b                                                ;
+
+No.     Time           Source                Destination           Protocol Length Info
+     16 6.933164800    169.254.183.41        169.254.215.105       TCP      60     8000 → 55296 [ACK] Seq=1 Ack=2 Win=32768 Len=0
+
+Frame 16: Packet, 60 bytes on wire (480 bits), 60 bytes captured (480 bits) on interface \Device\NPF_{222E763F-F9C7-40C2-AFA0-896F81F0A5AE}, id 0
+Ethernet II, Src: Megger_02:b1:09 (00:26:a1:02:b1:09), Dst: DongguanKing_7:66:fc (34:29:8f:77:66:fc)
+Internet Protocol Version 4, Src: 169.254.183.41, Dst: 169.254.215.105
+Transmission Control Protocol, Src Port: 8000, Dst Port: 55296, Seq: 1, Ack: 2, Len: 0
+
+No.     Time           Source                Destination           Protocol Length Info
+     17 6.934479700    169.254.183.41        169.254.215.105       TCP      296    8000 → 55296 [PSH, ACK] Seq=1 Ack=2 Win=32768 Len=242
+
+Frame 17: Packet, 296 bytes on wire (2368 bits), 296 bytes captured (2368 bits) on interface \Device\NPF_{222E763F-F9C7-40C2-AFA0-896F81F0A5AE}, id 0
+Ethernet II, Src: Megger_02:b1:09 (00:26:a1:02:b1:09), Dst: DongguanKing_7:66:fc (34:29:8f:77:66:fc)
+Internet Protocol Version 4, Src: 169.254.183.41, Dst: 169.254.215.105
+Transmission Control Protocol, Src Port: 8000, Dst Port: 55296, Seq: 1, Ack: 2, Len: 242
+Data (242 bytes)
+
+0000  4e 4f 4e 45 3a 49 44 4c 45 20 2c 4d 61 78 41 43   NONE:IDLE ,MaxAC
+0010  3a 30 2e 30 30 30 2c 41 43 3a 30 2e 30 30 30 2c   :0.000,AC:0.000,
+0020  53 41 43 3a 32 36 2e 37 31 39 2c 41 76 67 3a 30   SAC:26.719,Avg:0
+0030  2e 30 30 30 2c 44 63 3a 30 2e 30 30 30 2c 56 69   .000,Dc:0.000,Vi
+0040  6e 3a 32 30 34 2e 34 39 2c 54 69 6d 65 3a 30 2e   n:204.49,Time:0.
+0050  30 30 30 30 2c 42 49 31 3a 30 2e 30 30 30 30 30   0000,BI1:0.00000
+0060  2c 42 49 32 3a 30 2e 30 30 30 30 30 2c 45 78 74   ,BI2:0.00000,Ext
+0070  56 3a 30 2e 30 33 38 35 36 35 2c 45 78 74 49 3a   V:0.038565,ExtI:
+0080  30 2e 30 30 30 2c 54 61 70 3a 30 2e 30 30 30 30   0.000,Tap:0.0000
+0090  2c 30 2e 30 30 30 2c 54 65 6d 70 73 3a 32 37 2e   ,0.000,Temps:27.
+00a0  30 30 3a 32 37 2e 30 30 3a 32 37 2e 30 30 2c 45   00:27.00:27.00,E
+00b0  72 72 6f 72 3a 30 2c 52 41 3a 32 3a 34 2e 39 33   rror:0,RA:2:4.93
+00c0  2c 4f 54 3a 33 2c 30 2e 30 30 2c 30 2e 30 30 2c   ,OT:3,0.00,0.00,
+00d0  50 4d 73 3a 31 38 2e 33 2c 33 36 2e 31 2c 54 53   PMs:18.3,36.1,TS
+00e0  3a 31 38 32 35 33 2c 30 2c 30 2e 30 30 30 3b 0d   :18253,0,0.000;.
+00f0  0a 3b                                             .;
+
+No.     Time           Source                Destination           Protocol Length Info
+     18 6.934973300    169.254.215.105       169.254.183.41        TCP      55     55296 → 8000 [PSH, ACK] Seq=2 Ack=243 Win=65293 Len=1
+
+Frame 18: Packet, 55 bytes on wire (440 bits), 55 bytes captured (440 bits) on interface \Device\NPF_{222E763F-F9C7-40C2-AFA0-896F81F0A5AE}, id 0
+Ethernet II, Src: DongguanKing_7:66:fc (34:29:8f:77:66:fc), Dst: Megger_02:b1:09 (00:26:a1:02:b1:09)
+Internet Protocol Version 4, Src: 169.254.215.105, Dst: 169.254.183.41
+Transmission Control Protocol, Src Port: 55296, Dst Port: 8000, Seq: 2, Ack: 243, Len: 1
+Data (1 byte)
+
+0000  3b                                                ;
+
+No.     Time           Source                Destination           Protocol Length Info
+     19 6.935653400    169.254.183.41        169.254.215.105       TCP      60     8000 → 55296 [ACK] Seq=243 Ack=3 Win=32768 Len=0
+
+Frame 19: Packet, 60 bytes on wire (480 bits), 60 bytes captured (480 bits) on interface \Device\NPF_{222E763F-F9C7-40C2-AFA0-896F81F0A5AE}, id 0
+Ethernet II, Src: Megger_02:b1:09 (00:26:a1:02:b1:09), Dst: DongguanKing_7:66:fc (34:29:8f:77:66:fc)
+Internet Protocol Version 4, Src: 169.254.183.41, Dst: 169.254.215.105
+Transmission Control Protocol, Src Port: 8000, Dst Port: 55296, Seq: 243, Ack: 3, Len: 0
+
+No.     Time           Source                Destination           Protocol Length Info
+     20 6.936955100    169.254.183.41        169.254.215.105       TCP      296    8000 → 55296 [PSH, ACK] Seq=243 Ack=3 Win=32768 Len=242
+
+Frame 20: Packet, 296 bytes on wire (2368 bits), 296 bytes captured (2368 bits) on interface \Device\NPF_{222E763F-F9C7-40C2-AFA0-896F81F0A5AE}, id 0
+Ethernet II, Src: Megger_02:b1:09 (00:26:a1:02:b1:09), Dst: DongguanKing_7:66:fc (34:29:8f:77:66:fc)
+Internet Protocol Version 4, Src: 169.254.183.41, Dst: 169.254.215.105
+Transmission Control Protocol, Src Port: 8000, Dst Port: 55296, Seq: 243, Ack: 3, Len: 242
+Data (242 bytes)
+
+0000  4e 4f 4e 45 3a 49 44 4c 45 20 2c 4d 61 78 41 43   NONE:IDLE ,MaxAC
+0010  3a 30 2e 30 30 30 2c 41 43 3a 30 2e 30 30 30 2c   :0.000,AC:0.000,
+0020  53 41 43 3a 32 36 2e 37 31 39 2c 41 76 67 3a 30   SAC:26.719,Avg:0
+0030  2e 30 30 30 2c 44 63 3a 30 2e 30 30 30 2c 56 69   .000,Dc:0.000,Vi
+0040  6e 3a 32 30 34 2e 34 39 2c 54 69 6d 65 3a 30 2e   n:204.49,Time:0.
+0050  30 30 30 30 2c 42 49 31 3a 30 2e 30 30 30 30 30   0000,BI1:0.00000
+0060  2c 42 49 32 3a 30 2e 30 30 30 30 30 2c 45 78 74   ,BI2:0.00000,Ext
+0070  56 3a 30 2e 30 33 38 35 36 35 2c 45 78 74 49 3a   V:0.038565,ExtI:
+0080  30 2e 30 30 30 2c 54 61 70 3a 30 2e 30 30 30 30   0.000,Tap:0.0000
+0090  2c 30 2e 30 30 30 2c 54 65 6d 70 73 3a 32 37 2e   ,0.000,Temps:27.
+00a0  30 30 3a 32 37 2e 30 30 3a 32 37 2e 30 30 2c 45   00:27.00:27.00,E
+00b0  72 72 6f 72 3a 30 2c 52 41 3a 32 3a 34 2e 39 33   rror:0,RA:2:4.93
+00c0  2c 4f 54 3a 33 2c 30 2e 30 30 2c 30 2e 30 30 2c   ,OT:3,0.00,0.00,
+00d0  50 4d 73 3a 31 37 2e 39 2c 33 36 2e 31 2c 54 53   PMs:17.9,36.1,TS
+00e0  3a 31 38 32 35 33 2c 30 2c 30 2e 30 30 30 3b 0d   :18253,0,0.000;.
+00f0  0a 3b                                             .;

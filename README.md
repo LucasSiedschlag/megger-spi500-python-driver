@@ -19,7 +19,7 @@ The current-test flow follows the behavior validated on the physical SPI500:
 1. Connect to the SPI500 TCP session.
 2. Query idle/config/status and set the line input mode.
 3. Send `su;` to match the official Ethernet startup path.
-4. Wait `2.0 s` after startup.
+4. Wait `0.2 s` after startup.
 5. Preselect the physical output with `OTAP,<output>,0,P,0;`.
 6. Use no extra post-preselect delay by default.
 7. Send the current test program.
@@ -106,7 +106,7 @@ params = CurrentTestParameters(
     max_current=575.0,
     range_from_current=575.0,
     preselect_output_before_sequence=True,
-    post_startup_delay_s=2.0,
+    post_startup_delay_s=0.2,
     post_output_select_delay_s=0.0,
 )
 
@@ -150,7 +150,7 @@ Useful current-test flags:
 - `--collect-sample-log`: include `QSmpl` diagnostics in the result;
 - `--session-log <path>`: write raw TX/RX JSONL traffic;
 - `--skip-output-preselect`: disable the validated preselect path;
-- `--post-startup-delay <seconds>`: default `2.0`;
+- `--post-startup-delay <seconds>`: default `0.2`;
 - `--post-output-select-delay <seconds>`: default `0.0`.
 
 ## Physical output mapping

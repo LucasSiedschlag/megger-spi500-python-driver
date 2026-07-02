@@ -43,7 +43,7 @@ params = CurrentTestParameters(
     max_current=575.0,
     range_from_current=575.0,
     preselect_output_before_sequence=True,
-    post_startup_delay_s=2.0,
+    post_startup_delay_s=0.2,
     post_output_select_delay_s=0.0,
 )
 
@@ -83,7 +83,7 @@ The fixed-current helper and CLI use this bench-validated behavior by default:
 1. Connect to SPI500 TCP port 8000.
 2. Query idle/config/status and set line input mode.
 3. Send `su;` startup command.
-4. Wait 2.0 s after startup.
+4. Wait 0.2 s after startup.
 5. Preselect the physical output with `OTAP,<output>,0,P,0;`.
 6. Use no extra post-preselect delay by default.
 7. Send the current test sequence and poll with `QRECLOSE;`.

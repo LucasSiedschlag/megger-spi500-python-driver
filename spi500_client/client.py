@@ -700,7 +700,10 @@ class Spi500Client:
 
             try:
                 chunk = self._sock.recv(DEFAULT_SOCKET_CHUNK_SIZE)
-            except TimeoutError:
+            except (TimeoutError, socket.timeout):
+                # On Python <= 3.9 ``socket.timeout`` is a distinct OSError subclass,
+                # not an alias of ``TimeoutError`` (aliased only from 3.10). Catch both
+                # so a per-recv timeout keeps polling instead of aborting the read.
                 if buffer and last_data_at is not None and now - last_data_at >= idle_timeout:
                     break
                 if allow_empty and not buffer and now - started >= total_timeout:

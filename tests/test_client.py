@@ -130,6 +130,30 @@ class ClientTests(unittest.TestCase):
         with self.assertRaises(Spi500SessionBusyError):
             client.send_command(";")
 
+    def test_read_response_tolerates_socket_timeout_between_chunks(self) -> None:
+        # On Python <= 3.9 ``socket.timeout`` is a distinct OSError subclass, not an
+        # alias of ``TimeoutError`` (aliased only from 3.10). A per-recv timeout must
+        # keep the read loop polling; without catching socket.timeout the read aborts
+        # with Spi500ConnectionError on 3.9.
+        import socket
+
+        client = Spi500Client("127.0.0.1", logger=logging.getLogger("test"))
+        client._log_traffic = lambda direction, payload: None  # type: ignore[method-assign]
+
+        class TimingOutSocket:
+            def __init__(self) -> None:
+                self._steps: list[Any] = [socket.timeout("timed out"), b"APPLYI:DONE;"]
+
+            def recv(self, _size: int) -> bytes:
+                step = self._steps.pop(0)
+                if isinstance(step, BaseException):
+                    raise step
+                return cast(bytes, step)
+
+        client._sock = TimingOutSocket()  # type: ignore[assignment]
+        response = client._read_response(timeout=1.0)
+        self.assertIn("APPLYI:DONE", response)
+
     def test_initialize_ethernet_session_matches_connection_log_sequence(self) -> None:
         client = RecordingSpi500Client()
         client.connect()
@@ -305,7 +329,7 @@ class ClientTests(unittest.TestCase):
         self.assertEqual(client.commands[:5], [";", "QCFG;", ";", "LineInputMode,240;", "su;"])
         first_test_command = client.commands[5]
         self.assertEqual(first_test_command, "OTAP,3,0,P,0;")
-        sleep_mock.assert_any_call(2.0)
+        sleep_mock.assert_any_call(0.2)
         self.assertIn("APPLYI,5,1000.000,0,0.000,-1.0000,1,0.200,0,-1.0,20,0,0;", client.commands)
 
     def test_close_sends_best_effort_su_before_closing_socket(self) -> None:

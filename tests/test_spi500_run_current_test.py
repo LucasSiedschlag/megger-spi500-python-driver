@@ -68,7 +68,7 @@ class Spi500RunCurrentTestToolTests(unittest.TestCase):
             test_timeout=None,
             collect_sample_log=False,
             preselect_output_before_sequence=True,
-            post_startup_delay=2.0,
+            post_startup_delay=0.2,
             post_output_select_delay=0.0,
         )
         with self.assertRaises(ValueError):
@@ -114,7 +114,7 @@ class Spi500RunCurrentTestToolTests(unittest.TestCase):
         self.assertEqual(call["parameters"]["booster_mode"], "S")
         self.assertTrue(call["parameters"]["collect_sample_log"])
         self.assertTrue(call["parameters"]["preselect_output_before_sequence"])
-        self.assertEqual(call["parameters"]["post_startup_delay_s"], 2.0)
+        self.assertEqual(call["parameters"]["post_startup_delay_s"], 0.2)
         self.assertEqual(call["parameters"]["post_output_select_delay_s"], 0.0)
         self.assertTrue(callable(call["on_sample"]))
 
